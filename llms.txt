@@ -10,7 +10,7 @@ Asimov Code turns high-cost, document-heavy and decision-heavy business workflow
 
 - Embedded AI engineering / Forward-Deployed Engineering (FDE): senior engineers work inside the client's meetings, repositories and systems, and own the path from process diagnosis to production operation.
 - AI workflow automation: production systems for document handling, research, classification, routing, customer support, CRM, ERP and operational decisions.
-- Agent Software Factory: a governed capability for selecting, building, evaluating, deploying and operating repeatable AI workflows across a company.
+- Agent Factory: a shared production line for AI agents inside a company. System connections, access rights, quality checks, human approvals and monitoring are set up once, and each new workflow reuses them. Example workflows: quote requests, supplier invoices, customer calls.
 - AI architecture and governance: identity, permissions, audit trails, human approval, evaluation, observability and cost controls.
 
 ## Delivery model
@@ -22,7 +22,7 @@ Asimov Code turns high-cost, document-heavy and decision-heavy business workflow
 
 ## Engagement
 
-In one week of discovery, Asimov Code analyses the client's business processes, identifies bottlenecks and delivers a plan to improve workflows and implement AI, with a proposed timeline.
+The first week of discovery is currently free. In that week, Asimov Code analyses the client's business processes, identifies bottlenecks and delivers a plan to improve workflows and implement AI, with a proposed timeline.
 
 ## Ownership
 
