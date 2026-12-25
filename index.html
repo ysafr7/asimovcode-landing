@@ -18,6 +18,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script defer src="analytics.js"></script>
+<script defer src="https://cloud.umami.is/script.js"
+        data-website-id="cceddf85-62cb-485b-a4a0-019593ebce7c"
+        data-domains="asimovcode.com,www.asimovcode.com"
+        data-before-send="asimovAnalyticsPayload"
+        data-do-not-track="true"
+        data-fetch-credentials="omit"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,19 +47,19 @@
     <a class="nav-link" href="#services">Services</a>
     <a class="nav-link" href="#factory">Factory</a>
     <a class="nav-link" href="#process">How it works</a>
-    <a class="btn btn-dark nav-cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;↗</a>
+    <a class="btn btn-dark nav-cta" data-analytics-booking="header" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;↗</a>
   </nav>
 </header>
 
 <main>
-<section id="top" class="hero dark">
+<section id="top" class="hero dark" data-analytics-section="hero">
   <div class="container hero-inner">
     <div class="hero-main">
       <span class="pill">EMBEDDED AI ENGINEERING FOR BUSINESS</span>
       <h1>We turn <span class="accent">high-cost</span> business workflows into production AI systems.</h1>
       <p class="hero-lede">In one week of discovery, we analyse your business processes, identify bottlenecks and deliver a plan to improve workflows and implement AI, with a proposed timeline.</p>
       <div class="hero-actions">
-        <a class="btn btn-light" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;↗</a>
+        <a class="btn btn-light" data-analytics-booking="hero" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;↗</a>
         <a class="text-link" href="#process">See the production model&nbsp;&nbsp;↓</a>
       </div>
       <div class="hero-tags">WORKFLOW AUTOMATION&nbsp;&nbsp;/&nbsp;&nbsp;FDE&nbsp;&nbsp;/&nbsp;&nbsp;PRODUCTION AI&nbsp;&nbsp;/&nbsp;&nbsp;GOVERNANCE</div>
@@ -78,7 +85,7 @@
   <div class="fact"><p class="fact-value">Your IP</p><p class="fact-desc">client-specific code and deployment assets stay yours</p></div>
 </section>
 
-<section id="services" class="container services">
+<section id="services" class="container services" data-analytics-section="services">
   <p class="eyebrow">01 / THE BUSINESS CASE</p>
   <div class="services-head">
     <h2>AI for work that is too important for a chatbot — and too complex for off-the-shelf software.</h2>
@@ -92,7 +99,7 @@
   </div>
 </section>
 
-<section id="factory" class="pilot">
+<section id="factory" class="pilot" data-analytics-section="factory">
   <div class="container pilot-inner">
     <p class="eyebrow">02 / THE AGENT SOFTWARE FACTORY</p>
     <h2>First prove one workflow. Then make the next one faster.</h2>
@@ -106,7 +113,7 @@
   </div>
 </section>
 
-<section id="process" class="process dark">
+<section id="process" class="process dark" data-analytics-section="process">
   <div class="container process-inner">
     <p class="eyebrow">03 / THE FDE DELIVERY MODEL</p>
     <h2>From business discovery<br>to a workflow in production.</h2>
@@ -120,7 +127,7 @@
   </div>
 </section>
 
-<section class="container deliverables">
+<section class="container deliverables" data-analytics-section="deliverables">
   <div class="deliverables-head">
     <p class="eyebrow">04 / WHAT YOU OWN</p>
     <h2 class="deliverables-title">A working capability, not a consulting artefact.</h2>
@@ -136,7 +143,7 @@
   </ol>
 </section>
 
-<section class="proof dark">
+<section class="proof dark" data-analytics-section="decision_makers">
   <div class="container proof-inner">
     <p class="eyebrow">BUILT FOR DECISION-MAKERS</p>
     <h2>For the company ready to move beyond AI experiments.</h2>
@@ -148,7 +155,7 @@
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="contact" data-analytics-section="contact">
   <div class="container contact-inner">
     <div class="contact-head">
       <p class="contact-eyebrow">LET’S FIND THE FIRST WORKFLOW</p>
@@ -156,7 +163,7 @@
     </div>
     <div class="contact-body">
       <p>Choose a time for a 30-minute Google Meet call to discuss your current process and where it gets stuck.</p>
-      <a class="btn btn-white" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;&nbsp;&nbsp;↗</a>
+      <a class="btn btn-white" data-analytics-booking="contact" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;&nbsp;&nbsp;↗</a>
       <a class="contact-email" href="mailto:dima@asimovcode.com">dima@asimovcode.com</a>
     </div>
   </div>
