@@ -18,14 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script defer src="analytics.js"></script>
 <script defer src="factory-demo.js"></script>
-<script defer src="https://cloud.umami.is/script.js"
-        data-website-id="cceddf85-62cb-485b-a4a0-019593ebce7c"
-        data-domains="asimovcode.com,www.asimovcode.com"
-        data-before-send="asimovAnalyticsPayload"
-        data-do-not-track="true"
-        data-fetch-credentials="omit"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -111,11 +104,22 @@
         <button class="demo-toggle" type="button" data-demo-toggle hidden>Pause</button>
       </div>
       <div class="demo-tabs" role="group" aria-label="Choose an example workflow" data-demo-tabs hidden>
-        <button type="button" aria-pressed="true">Quote request</button>
+        <button type="button" aria-pressed="true">Delivery delay</button>
+        <button type="button" aria-pressed="false">Quote request</button>
         <button type="button" aria-pressed="false">Supplier invoice</button>
         <button type="button" aria-pressed="false">Customer call</button>
       </div>
       <div class="demo-flows">
+        <div class="demo-flow">
+          <h3>Delivery delay</h3>
+          <ol class="demo-line">
+            <li class="station" data-kind="input" data-uses="connectors"><span class="station-track" aria-hidden="true"></span><p class="station-kind">INPUT</p><p class="station-name">Delay appears</p><p class="station-desc">A carrier email or tracking update shows a late parcel</p></li>
+            <li class="station" data-kind="agent" data-uses="connectors access"><span class="station-track" aria-hidden="true"></span><p class="station-kind">AGENT</p><p class="station-name">Find the order</p><p class="station-desc">Matches the parcel to the order, customer and promised date</p></li>
+            <li class="station" data-kind="agent" data-uses="quality"><span class="station-track" aria-hidden="true"></span><p class="station-kind">AGENT</p><p class="station-name">Prepare the fix</p><p class="station-desc">Drafts the customer message and suggests a reshipment or refund</p></li>
+            <li class="station" data-kind="person" data-uses="approvals"><span class="station-track" aria-hidden="true"></span><p class="station-kind">PERSON</p><p class="station-name">Approve</p><p class="station-desc">Your operations team confirms or changes the decision</p></li>
+            <li class="station" data-kind="result" data-uses="connectors monitoring"><span class="station-track" aria-hidden="true"></span><p class="station-kind">RESULT</p><p class="station-name">Customer informed</p><p class="station-desc">The message goes out and the order system is updated</p></li>
+          </ol>
+        </div>
         <div class="demo-flow">
           <h3>Quote request</h3>
           <ol class="demo-line">
@@ -171,13 +175,21 @@
   <div class="container process-inner">
     <p class="eyebrow">03 / THE FDE DELIVERY MODEL</p>
     <h2>From business discovery<br>to a workflow in production.</h2>
-    <p class="process-lede">Forward-Deployed Engineering means our engineers work alongside your operations and technology teams through discovery, planning, implementation and rollout.</p>
+    <p class="process-lede">Forward-Deployed Engineering means our engineers work alongside your operations and technology teams through discovery, planning, implementation and rollout. We work remotely and visit in person for key meetings.</p>
     <ol class="weeks">
       <li class="week"><p class="week-num">01 / DISCOVER · FREE WEEK</p><h3>Understand how work gets done</h3><p class="week-desc">We talk with process owners and the people doing the work. We map workflows, data and systems, identify bottlenecks and measure how the process performs today.</p><p class="week-out">↗&nbsp;&nbsp;Process map, bottlenecks and baseline</p></li>
       <li class="week"><p class="week-num">02 / PLAN</p><h3>Plan what to improve and build</h3><p class="week-desc">Based on discovery, we prioritise improvements by impact, effort and risk. Together we agree what to simplify, where AI can help, how to measure success and when we can deliver.</p><p class="week-out">↗&nbsp;&nbsp;Process improvement plan and implementation timeline</p></li>
       <li class="week"><p class="week-num">03 / BUILD</p><h3>Work in your environment</h3><p class="week-desc">Connect the real tools and data, build the workflow, test it against representative cases and put it in the hands of its owners.</p><p class="week-out">↗&nbsp;&nbsp;Working system, evaluation results, feedback</p></li>
       <li class="week week-final"><p class="week-num">04 / OPERATE</p><h3>Ship, measure, transfer</h3><p class="week-desc">Go live with monitoring, approvals and a runbook. Compare against the baseline, improve the system and hand over a capability your team can own.</p><p class="week-out">↗&nbsp;&nbsp;Production release, runbook, next roadmap</p></li>
     </ol>
+    <div class="free-week">
+      <h3>How the free week works</h3>
+      <div class="proof-grid">
+        <div><h4>What we need from you</h4><p>One person who owns the process, a few short calls with the people doing the work, and sample data or read-only access.</p></div>
+        <div><h4>What you get</h4><p>A process map, the main bottlenecks, a baseline to measure against and an improvement plan with a timeline.</p></div>
+        <div><h4>What happens next</h4><p>The plan is yours to keep, with no obligation to continue. If you want us to build it, we agree the scope and price first.</p></div>
+      </div>
+    </div>
   </div>
 </section>
 
