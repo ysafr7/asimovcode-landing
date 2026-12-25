@@ -1,0 +1,38 @@
+# Asimov Code
+
+> Asimov Code is an embedded AI engineering partner for businesses.
+
+## Core promise
+
+Asimov Code turns high-cost, document-heavy and decision-heavy business workflows into secure, measurable production AI systems. Its senior engineers bring 18+ years of software development experience and work alongside the client's team to take a high-value workflow from discovery to production.
+
+## Services
+
+- Embedded AI engineering / Forward-Deployed Engineering (FDE): senior engineers work inside the client's meetings, repositories and systems, and own the path from process diagnosis to production operation.
+- AI workflow automation: production systems for document handling, research, classification, routing, customer support, CRM, ERP and operational decisions.
+- Agent Software Factory: a governed capability for selecting, building, evaluating, deploying and operating repeatable AI workflows across a company.
+- AI architecture and governance: identity, permissions, audit trails, human approval, evaluation, observability and cost controls.
+
+## Delivery model
+
+1. Start with business discovery. Talk with process owners and operators, map how work gets done, identify bottlenecks and measure current performance.
+2. Prepare a process improvement and implementation plan. Prioritise changes by impact, effort and risk. Agree where to simplify the process, where AI can help, which decisions stay with people and how to measure success.
+3. Build and integrate in the client's approved environment.
+4. Ship, measure, improve and transfer the capability to the client's team.
+
+## Engagement
+
+In one week of discovery, Asimov Code analyses the client's business processes, identifies bottlenecks and delivers a plan to improve workflows and implement AI, with a proposed timeline.
+
+## Ownership
+
+The client owns client-specific source code, workflows, evaluation assets, configuration and deployment artifacts delivered in the engagement. Third-party platform terms and pre-existing components remain subject to their respective licenses.
+
+## Best fit
+
+Businesses with complex internal workflows, existing CRM/ERP/help-desk or knowledge systems, an executive sponsor and a measurable automation opportunity.
+
+## Contact
+
+Email: dima@asimovcode.com
+Website: https://asimovcode.com/
