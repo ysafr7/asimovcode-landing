@@ -7,7 +7,12 @@
 <meta name="description" content="Senior AI engineers who turn high-cost business workflows into production AI systems and build your Agent Factory. Starts with a free week of discovery.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://asimovcode.com/">
+<link rel="alternate" hreflang="en" href="https://asimovcode.com/">
+<link rel="alternate" hreflang="de" href="https://asimovcode.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://asimovcode.com/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
 <meta property="og:url" content="https://asimovcode.com/">
 <meta property="og:title" content="Asimov Code — AI agents that cut operating costs">
 <meta property="og:description" content="Start with a free week of discovery. We analyse your processes, then build the AI workflows and the Agent Factory behind them.">
@@ -48,7 +53,11 @@
   <nav class="nav" aria-label="Primary navigation">
     <a class="nav-link" href="#services">Services</a>
     <a class="nav-link" href="#factory">Agent Factory</a>
-    <a class="nav-link" href="#process">How it works</a>
+    <a class="nav-link" href="#process">How it works (FDE)</a>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="/" hreflang="en" lang="en" aria-current="page" aria-label="English">EN</a>
+      <a href="/de/" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+    </div>
     <a class="btn btn-dark nav-cta" data-analytics-booking="header" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;↗</a>
   </nav>
 </header>
@@ -59,7 +68,7 @@
     <div class="hero-main">
       <span class="pill">EMBEDDED AI ENGINEERING FOR BUSINESS</span>
       <h1><span class="accent">Cut operating costs</span> with AI agents built for your business.</h1>
-      <p class="hero-lede">Start with a free week of discovery. We analyse your business processes, identify bottlenecks and deliver a plan to improve workflows and implement AI, with a proposed timeline.</p>
+      <p class="hero-lede">Start with a free week of discovery. We map one high-cost business workflow, identify bottlenecks and deliver a plan for improving it and implementing AI, with a proposed timeline.</p>
       <div class="hero-actions">
         <a class="btn btn-light" data-analytics-booking="hero" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3LTopu9e16CWxrsJam56oKbBs5hdQc8aKWSp-qm0WkGFxJtm4Lv5FzhgqjAnP55pfpvagQVhz6">Book a discovery call&nbsp;&nbsp;↗</a>
         <a class="text-link" href="#factory">See how an Agent Factory works&nbsp;&nbsp;↓</a>
@@ -109,7 +118,7 @@
     <div class="demo" data-factory-demo>
       <div class="demo-head">
         <div><p class="demo-label">ILLUSTRATIVE EXAMPLE</p><p class="demo-title">One factory, many workflows.</p></div>
-        <button class="demo-toggle" type="button" data-demo-toggle hidden>Pause</button>
+        <button class="demo-toggle" type="button" data-demo-toggle data-play-label="Play" data-pause-label="Pause" hidden>Pause</button>
       </div>
       <div class="demo-tabs" role="group" aria-label="Choose an example workflow" data-demo-tabs hidden>
         <button type="button" aria-pressed="true">Delivery delay</button>
@@ -121,12 +130,13 @@
         <div class="demo-flow">
           <h3>Delivery delay</h3>
           <ol class="demo-line">
-            <li class="station" data-kind="input" data-uses="connectors"><span class="station-track" aria-hidden="true"></span><p class="station-kind">INPUT</p><p class="station-name">Delay appears</p><p class="station-desc">A carrier email or tracking update shows a late parcel</p></li>
-            <li class="station" data-kind="agent" data-uses="connectors access"><span class="station-track" aria-hidden="true"></span><p class="station-kind">AGENT</p><p class="station-name">Find the order</p><p class="station-desc">Matches the parcel to the order, customer and promised date</p></li>
+            <li class="station" data-kind="input" data-uses="connectors"><span class="station-track" aria-hidden="true"></span><p class="station-kind">INPUT</p><p class="station-name">Delay detected</p><p class="station-desc">A carrier email or tracking update flags a late shipment</p></li>
+            <li class="station" data-kind="agent" data-uses="connectors access"><span class="station-track" aria-hidden="true"></span><p class="station-kind">AGENT</p><p class="station-name">Find the order</p><p class="station-desc">Matches the shipment to the order, customer and promised date in the ERP</p></li>
             <li class="station" data-kind="agent" data-uses="quality"><span class="station-track" aria-hidden="true"></span><p class="station-kind">AGENT</p><p class="station-name">Prepare the fix</p><p class="station-desc">Drafts the customer message and suggests a reshipment or refund</p></li>
             <li class="station" data-kind="person" data-uses="approvals"><span class="station-track" aria-hidden="true"></span><p class="station-kind">PERSON</p><p class="station-name">Approve</p><p class="station-desc">Your operations team confirms or changes the decision</p></li>
             <li class="station" data-kind="result" data-uses="connectors monitoring"><span class="station-track" aria-hidden="true"></span><p class="station-kind">RESULT</p><p class="station-name">Customer informed</p><p class="station-desc">The message goes out and the order system is updated</p></li>
           </ol>
+          <p class="demo-measure"><strong>What to measure in B2B distribution</strong> Time from the first sign of a delay to the customer update, plus manual work per case.</p>
         </div>
         <div class="demo-flow">
           <h3>Quote request</h3>

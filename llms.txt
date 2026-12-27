@@ -35,4 +35,5 @@ Businesses with complex internal workflows, existing CRM/ERP/help-desk or knowle
 ## Contact
 
 Email: dima@asimovcode.com
-Website: https://asimovcode.com/
+Website in English: https://asimovcode.com/
+Website in German: https://asimovcode.com/de/

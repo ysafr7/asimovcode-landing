@@ -139,8 +139,33 @@ h2 {
 }
 
 .nav-cta {
-  margin-left: 80px;
   min-width: 152px;
+}
+
+.language-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.language-switch a {
+  padding: 7px 8px;
+  border-radius: 4px;
+}
+
+.language-switch a[aria-current="page"] {
+  background: var(--soft);
+  color: var(--ink);
+}
+
+:lang(de) :is(h1, h2, h3, h4, .station-name, .fact-value) {
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 
 /* — dark sections — */
@@ -185,6 +210,12 @@ h1 {
   font-size: clamp(48px, 6.4vw, 84px);
   line-height: 1.04;
   letter-spacing: -0.045em;
+}
+
+.hero h1:lang(de) {
+  font-size: clamp(42px, 5.2vw, 72px);
+  hyphens: manual;
+  text-wrap: balance;
 }
 
 .hero-lede {
@@ -523,6 +554,19 @@ h1 {
 
 .station[data-kind="person"] { border-style: dashed; border-color: var(--lilac); }
 
+.demo-measure {
+  margin-top: 18px;
+  color: var(--dark-text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.demo-measure strong {
+  display: block;
+  color: var(--bg);
+  font-weight: 600;
+}
+
 .demo.is-animated .station-track { transform: scaleX(0); }
 .demo.is-animated .station.is-done .station-track { transform: scaleX(1); }
 .demo.is-animated .station.is-active { background: #443152; border-color: var(--lilac); }
@@ -788,7 +832,6 @@ h1 {
 /* — responsive — */
 @media (max-width: 1100px) {
   .nav { gap: 28px; }
-  .nav-cta { margin-left: 16px; }
 }
 
 @media (max-width: 960px) {
@@ -802,8 +845,9 @@ h1 {
 }
 
 @media (max-width: 860px) {
+  .site-header .nav { margin-left: auto; }
   .nav-link { display: none; }
-  .nav-cta { margin-left: 0; min-width: 0; }
+  .nav-cta { min-width: 0; }
 
   .pilot-card { flex-basis: 100%; min-width: 0; margin-top: 0; }
 
@@ -813,6 +857,8 @@ h1 {
 @media (max-width: 600px) {
   .logo { font-size: 18px; }
   .nav-cta { padding: 12px 16px; font-size: 14px; }
+  .nav { gap: 10px; }
+  .language-switch a { padding-inline: 5px; }
 
   .hero-inner { padding-top: 32px; padding-bottom: 56px; }
   .hero-main { flex-basis: 100%; }

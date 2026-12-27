@@ -1,4 +1,4 @@
-// Plays the Agent Factory example. Without JS all three workflows stay visible as plain lists.
+// Plays the Agent Factory examples. The workflow lists stay visible without JS.
 (() => {
   const STEP_MS = 2400;
   const HOLD_MS = 2000;
@@ -84,7 +84,7 @@
 
   toggle.addEventListener("click", () => {
     paused = !paused;
-    toggle.textContent = paused ? "Play" : "Pause";
+    toggle.textContent = paused ? toggle.dataset.playLabel : toggle.dataset.pauseLabel;
     sync();
   });
 
